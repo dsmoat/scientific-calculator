@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Scientific Calculator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="calculator-shell" aria-label="Scientific calculator">
+    <section class="calculator-card">
+      <header class="calculator-header">
+        <div>
+          <p class="eyebrow">GitHub Pages Ready</p>
+          <h1>Scientific Calculator</h1>
+        </div>
+        <button class="mode-pill" type="button" data-action="toggle-sign" aria-label="Toggle sign">±</button>
+      </header>
+
+      <section class="display-panel" aria-live="polite">
+        <div id="history" class="history" aria-label="Calculation history"></div>
+        <output id="display" class="display" aria-label="Current expression">0</output>
+      </section>
+
+      <section class="keypad" aria-label="Calculator keys">
+        <button type="button" class="key function" data-action="clear">AC</button>
+        <button type="button" class="key function" data-action="backspace">⌫</button>
+        <button type="button" class="key operator" data-value="%">%</button>
+        <button type="button" class="key operator" data-value="/">÷</button>
+
+        <button type="button" class="key scientific" data-value="sin(">sin</button>
+        <button type="button" class="key scientific" data-value="cos(">cos</button>
+        <button type="button" class="key scientific" data-value="tan(">tan</button>
+        <button type="button" class="key scientific" data-value="sqrt(">√</button>
+
+        <button type="button" class="key scientific" data-value="log(">log</button>
+        <button type="button" class="key scientific" data-value="ln(">ln</button>
+        <button type="button" class="key operator" data-value="^">xʸ</button>
+        <button type="button" class="key operator" data-value="*">×</button>
+
+        <button type="button" class="key" data-value="7">7</button>
+        <button type="button" class="key" data-value="8">8</button>
+        <button type="button" class="key" data-value="9">9</button>
+        <button type="button" class="key operator" data-value="-">−</button>
+
+        <button type="button" class="key" data-value="4">4</button>
+        <button type="button" class="key" data-value="5">5</button>
+        <button type="button" class="key" data-value="6">6</button>
+        <button type="button" class="key operator" data-value="+">+</button>
+
+        <button type="button" class="key" data-value="1">1</button>
+        <button type="button" class="key" data-value="2">2</button>
+        <button type="button" class="key" data-value="3">3</button>
+        <button type="button" class="key parentheses" data-value="(">(</button>
+
+        <button type="button" class="key zero" data-value="0">0</button>
+        <button type="button" class="key" data-value=".">.</button>
+        <button type="button" class="key parentheses" data-value=")">)</button>
+        <button type="button" class="key equals" data-action="calculate">=</button>
+      </section>
+
+      <p class="keyboard-hint">Keyboard: numbers, operators, parentheses, Enter, Backspace, Delete, and function names like sin( or sqrt(.</p>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
